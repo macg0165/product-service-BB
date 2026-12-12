@@ -5,73 +5,66 @@ pub fn fetch_products(_settings: &Settings) -> Vec<Product> {
     vec![
         Product {
             id: 1,
-            name: "Contoso Catnip's Friend".to_string(),
-            price: 9.99,
-            description: "Watch your feline friend embark on a fishing adventure with Contoso Catnip's Friend toy. Packed with irresistible catnip and dangling fish lure.".to_string(),
-            image: "/catnip.jpg".to_string()
+            name: "Apple MacBook Air 13\" (M3)".to_string(),
+            price: 1300.0,
+            description: "Thin and lightweight 13.6-inch Liquid Retina laptop powered by the Apple M3 chip with all-day battery life and silent fanless design.".to_string(),
+            image: "/placeholder.png".to_string()
         },
         Product {
             id: 2,
-            name: "Salty Sailor's Squeaky Squid".to_string(),
-            price: 6.99,
-            description: "Let your dog set sail with the Salty Sailor's Squeaky Squid. This interactive toy provides hours of fun, featuring multiple squeakers and crinkle tentacles.".to_string(),
-            image: "/squid.jpg".to_string()
+            name: "Dell XPS 15 Laptop".to_string(),
+            price: 1600.0,
+            description: "15.6-inch InfinityEdge display laptop with Intel Core Ultra performance, precision CNC aluminum chassis, and crisp studio-grade visuals.".to_string(),
+            image: "/placeholder.png".to_string()
         },
         Product {
             id: 3,
-            name: "Mermaid's Mice Trio".to_string(),
-            price: 12.99,
-            description: "Entertain your kitty with the Mermaid's Mice Trio. These adorable plush mice are dressed as mermaids and filled with catnip to captivate their curiosity.".to_string(),
-            image: "/mermaid.jpg".to_string()
+            name: "ASUS ROG Zephyrus G14 Gaming Laptop".to_string(),
+            price: 1450.0,
+            description: "Compact 14-inch OLED gaming laptop featuring dedicated RTX graphics, high-refresh-rate display, and advanced thermal cooling.".to_string(),
+            image: "/placeholder.png".to_string()
         },
         Product {
             id: 4,
-            name: "Ocean Explorer's Puzzle Ball".to_string(),
-            price: 11.99,
-            description: "Challenge your pet's problem-solving skills with the Ocean Explorer's Puzzle Ball. This interactive toy features hidden compartments and treats, providing mental stimulation and entertainment.".to_string(),
-            image: "/ocean.jpg".to_string()
+            name: "LG 65\" C4 4K OLED Smart TV".to_string(),
+            price: 1800.0,
+            description: "65-inch 4K OLED Evo smart TV delivering self-lit pixels, infinite contrast, Dolby Vision, and 144Hz gaming support.".to_string(),
+            image: "/placeholder.png".to_string()
         },
         Product {
             id: 5,
-            name: "Pirate Parrot Teaser Wand".to_string(),
-            price: 8.99,
-            description: "Engage your cat in a playful pursuit with the Pirate Parrot Teaser Wand. The colorful feathers and jingling bells mimic the mischievous charm of a pirate's parrot.".to_string(),
-            image: "/pirate.jpg".to_string()
+            name: "Samsung 55\" QLED 4K Smart TV".to_string(),
+            price: 850.0,
+            description: "55-inch Quantum Dot 4K HDR smart TV with vibrant color volume, sleek AirSlim profile, and built-in streaming apps.".to_string(),
+            image: "/placeholder.png".to_string()
         },
         Product {
             id: 6,
-            name: "Seafarer's Tug Rope".to_string(),
-            price: 14.99,
-            description: "Tug-of-war meets nautical adventure with the Seafarer's Tug Rope. Made from marine-grade rope, it's perfect for interactive play and promoting dental health in dogs.".to_string(),
-            image: "/tug.jpg".to_string()
+            name: "Sonos Beam (Gen 2) Soundbar".to_string(),
+            price: 500.0,
+            description: "Compact smart soundbar with panoramic Dolby Atmos spatial audio, crisp speech enhancement, and seamless Wi-Fi streaming.".to_string(),
+            image: "/placeholder.png".to_string()
         },
         Product {
             id: 7,
-            name: "Seashell Snuggle Bed".to_string(),
-            price: 19.99,
-            description: "Give your furry friend a cozy spot to curl up with the Seashell Snuggle Bed. Shaped like a seashell, this plush bed provides comfort and relaxation for cats and small dogs.".to_string(),
-            image: "/bed.jpg".to_string()
+            name: "Sony WH-1000XM5 Wireless Headphones".to_string(),
+            price: 400.0,
+            description: "Over-ear wireless headphones with industry-leading adaptive noise cancellation, multipoint Bluetooth, and up to 30 hours of battery life.".to_string(),
+            image: "/placeholder.png".to_string()
         },
         Product {
             id: 8,
-            name: "Nautical Knot Ball".to_string(),
-            price: 7.99,
-            description: "Unleash your dog's inner sailor with the Nautical Knot Ball. Made from sturdy ropes, it's perfect for fetching, tugging, and satisfying their chewing needs.".to_string(),
-            image: "/knot.jpg".to_string()
+            name: "Apple AirPods Pro (2nd Gen)".to_string(),
+            price: 250.0,
+            description: "Wireless noise-cancelling earbuds with H2 chip audio, Adaptive Transparency, Personalized Spatial Audio, and USB-C MagSafe charging case.".to_string(),
+            image: "/placeholder.png".to_string()
         },
         Product {
             id: 9,
-            name: "Contoso Claw's Crabby Cat Toy".to_string(),
-            price: 3.99,
-            description: "Watch your cat go crazy for Contoso Claw's Crabby Cat Toy. This crinkly and catnip-filled toy will awaken their hunting instincts and provide endless entertainment.".to_string(),
-            image: "/crabby.jpg".to_string()
-        },
-        Product {
-            id: 10,
-            name: "Ahoy Doggy Life Jacket".to_string(),
-            price: 5.99,
-            description: "Ensure your furry friend stays safe during water adventures with the Ahoy Doggy Life Jacket. Designed for dogs, this flotation device offers buoyancy and visibility in style.".to_string(),
-            image: "/lifejacket.jpg".to_string()
+            name: "JBL Charge 5 Portable Bluetooth Speaker".to_string(),
+            price: 180.0,
+            description: "Waterproof and dustproof IP67 portable Bluetooth speaker with bold JBL Pro Sound, 20-hour playtime, and built-in powerbank.".to_string(),
+            image: "/placeholder.png".to_string()
         }
     ]
 }
